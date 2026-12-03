@@ -40,18 +40,25 @@
       }
       .markdown-body > *:first-child { margin-top: 0 !important; }
       .markdown-body > *:last-child { margin-bottom: 0 !important; }
-      .markdown-body h1 {
+      .markdown-body h1,
+      .markdown-body h2 {
         margin-top: 24px;
         margin-bottom: 16px;
         font-weight: 600;
         line-height: 1.25;
         padding-bottom: 0.3em;
-        font-size: 2em;
         border-bottom: 1px solid #eaecef;
       }
+      .markdown-body h1 { font-size: 2em; }
+      .markdown-body h2 { font-size: 1.5em; }
       .markdown-body p {
         margin-top: 0;
         margin-bottom: 16px;
+      }
+      .markdown-body ul {
+        margin-top: 0;
+        margin-bottom: 16px;
+        padding-left: 2em;
       }
     </style>
   </head>
@@ -59,7 +66,10 @@
     <div class="container-lg markdown-body">
       <h1>MF Learnings</h1>
       <p>Learnings from fat-tail mutual fund research with Vipul Anand: method lessons, ideas from the wider financial world, and new-fund patterns. Research only; past returns are not a forecast.</p>
-      <p>Entries will be added over time.</p>
+      <h2>Entries</h2>
+      <ul>
+        <li>3 Dec 2026 — first entry: <a href="entries/2026-12-03-first-entry/2026-12-02-backlog-review.html">backlog review, 17 Nov to 2 Dec</a> and <a href="entries/2026-12-03-first-entry/2026-12-02-followup.html">follow-up on three items</a>.</li>
+      </ul>
       <p>Related research: <a href="https://mf.vipulanand.in">mf.vipulanand.in</a></p>
     </div>
   </body>

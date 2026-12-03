@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Follow-up: three items Vipul picked — MF Learnings</title>
+    <style>
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+        font-size: 14px;
+        line-height: 1.5;
+        color: #24292e;
+        background-color: #fff;
+      }
+      a {
+        color: #0366d6;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .container-lg {
+        max-width: 1012px;
+        margin-right: auto;
+        margin-left: auto;
+        padding-right: 16px;
+        padding-left: 16px;
+        margin-top: 32px;
+        margin-bottom: 32px;
+      }
+      .markdown-body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+        font-size: 16px;
+        line-height: 1.5;
+        word-wrap: break-word;
+        color: #24292e;
+      }
+      .markdown-body > *:first-child { margin-top: 0 !important; }
+      .markdown-body > *:last-child { margin-bottom: 0 !important; }
+      .markdown-body h1,
+      .markdown-body h2,
+      .markdown-body h3,
+      .markdown-body h4 {
+        margin-top: 24px;
+        margin-bottom: 16px;
+        font-weight: 600;
+        line-height: 1.25;
+      }
+      .markdown-body h1 {
+        padding-bottom: 0.3em;
+        font-size: 2em;
+        border-bottom: 1px solid #eaecef;
+      }
+      .markdown-body h2 {
+        padding-bottom: 0.3em;
+        font-size: 1.5em;
+        border-bottom: 1px solid #eaecef;
+      }
+      .markdown-body h3 { font-size: 1.25em; }
+      .markdown-body h4 { font-size: 1em; }
+      .markdown-body p {
+        margin-top: 0;
+        margin-bottom: 16px;
+      }
+      .markdown-body ul,
+      .markdown-body ol {
+        margin-top: 0;
+        margin-bottom: 16px;
+        padding-left: 2em;
+      }
+      .markdown-body li { margin-top: 0.25em; }
+      .markdown-body li + li { margin-top: 0.25em; }
+      .markdown-body hr {
+        height: 0.25em;
+        padding: 0;
+        margin: 24px 0;
+        background-color: #eaecef;
+        border: 0;
+      }
+      .markdown-body code {
+        padding: 0.2em 0.4em;
+        margin: 0;
+        font-size: 85%;
+        background-color: rgba(27,31,35,0.05);
+        border-radius: 3px;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      }
+      .markdown-body strong { font-weight: 600; }
+      .markdown-body blockquote {
+        margin: 0 0 16px;
+        padding: 0 1em;
+        color: #6a737d;
+        border-left: 0.25em solid #dfe2e5;
+      }
+      .page-nav {
+        margin: 0 0 16px;
+        font-size: 14px;
+      }
+      .page-footer {
+        margin-top: 32px;
+        padding-top: 16px;
+        border-top: 1px solid #eaecef;
+        color: #6a737d;
+        font-size: 14px;
+      }
+      .chart {
+        margin: 0 0 16px;
+      }
+      .chart img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        border: 1px solid #eaecef;
+        border-radius: 4px;
+        background: #fff;
+      }
+      .tbl {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        max-width: 100%;
+        margin: 0 0 16px;
+      }
+      .markdown-body table {
+        border-collapse: separate;
+        border-spacing: 0;
+        width: 100%;
+        font-size: 0.875em;
+      }
+      .markdown-body th,
+      .markdown-body td {
+        padding: 6px 13px;
+        border: 1px solid #dfe2e5;
+        text-align: left;
+        vertical-align: top;
+      }
+      .markdown-body th {
+        font-weight: 600;
+        background: #f6f8fa;
+      }
+      .tbl th:first-child,
+      .tbl td:first-child {
+        position: sticky;
+        left: 0;
+        z-index: 2;
+        background: #fff;
+        text-align: left;
+        white-space: normal;
+        border-right: 1px solid #d0d7de;
+        box-shadow: 2px 0 4px -2px rgba(29,35,48,0.12);
+      }
+      .tbl thead th:first-child {
+        z-index: 3;
+        background: #f6f8fa;
+      }
+      .tbl table.has-rank th:first-child,
+      .tbl table.has-rank td:first-child {
+        width: 2.1rem;
+        min-width: 2.1rem;
+        max-width: 2.1rem;
+        padding: 6px 4px;
+        text-align: center;
+        left: 0;
+        border-right: none;
+        box-shadow: none;
+      }
+      .tbl table.has-rank th:nth-child(2),
+      .tbl table.has-rank td:nth-child(2) {
+        position: sticky;
+        left: 2.1rem;
+        z-index: 2;
+        background: #fff;
+        text-align: left;
+        white-space: normal;
+        border-right: 1px solid #d0d7de;
+        box-shadow: 2px 0 4px -2px rgba(29,35,48,0.12);
+      }
+      .tbl table.has-rank thead th:first-child,
+      .tbl table.has-rank thead th:nth-child(2) {
+        z-index: 3;
+        background: #f6f8fa;
+      }
+      @media (max-width: 720px) {
+        .tbl th:first-child,
+        .tbl td:first-child {
+          min-width: 7rem;
+          max-width: 9.5rem;
+        }
+        .tbl table.has-rank th:first-child,
+        .tbl table.has-rank td:first-child {
+          width: 2.1rem;
+          min-width: 2.1rem;
+          max-width: 2.1rem;
+        }
+        .tbl table.has-rank th:nth-child(2),
+        .tbl table.has-rank td:nth-child(2) {
+          min-width: 6.5rem;
+          max-width: 8.5rem;
+        }
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="container-lg markdown-body">
+      <p class="page-nav"><a href="../../index.html">MF Learnings</a> · <a href="2026-12-02-backlog-review.html">Backlog review</a> · Follow-up</p>
+      <h1>Follow-up to the backlog review: three items Vipul picked</h1>
+<p>Written 2 Dec 2026 (IST). Learnings log. Research only: no rule, routine or verdict was changed. All money is in ₹. Past returns are not a forecast. Anything marked <strong>Proposal</strong> needs Vipul&rsquo;s approval before it becomes a rule. Anything marked <strong>Idea</strong> is only a thought.</p>
+<p>Charts for this file are in <code>charts/</code> (07 to 10). Data: Direct Growth NAVs from api.mfapi.in (an AMFI mirror) to 1 Dec 2026 (30 Nov for the Martin/Omega window), the fund house&rsquo;s own factsheet and press release, and the pipeline&rsquo;s 2 Dec run.</p>
+<hr />
+<h2>1. ICICI Pru Value Fund (120323), a deeper look</h2>
+<p><strong>In four sentences</strong></p>
+<ol>
+<li>The 790-day &ldquo;underwater&rdquo; spell (7 Sep 2018 to 5 Nov 2020) was a long stall, not one crash. The fund sat 5% to 14% below its September 2018 peak for 18 months while the Nifty went on to new highs, then fell 31% from the February 2020 level, then climbed back to its old peak in November 2020.</li>
+<li>In every big fall since, it fell less than the Nifty proxy: 33% vs 38% in 2020, 10% vs 17% in 2021-22, and 14% vs 16% and 13% vs 15% in the last two drops. It also fell less than the median value-fund peer in all four.</li>
+<li>It was ahead of the median value-fund peer in 64% of 1-year windows and 72% of 3-year windows since 2014 and 2016. The weak patches were 2017 and 2024 on 1-year and 2018 to 2019 on 3-year. It is behind that median right now on 1 year (by 1.6 points) and ahead on 3 years (by 6.4 points).</li>
+<li>The −1.1% last year is a small number sitting on a big swing: the fund was −9.7% on the fund house&rsquo;s own 31 Oct table, then rose 11.7% in November. One thing matters for the long record: the current three managers only took over in Jan 2021 and Nov 2024, so the 2018 to 2020 spell happened under an earlier team.</li>
+</ol>
+<p><strong>The 790-day spell</strong> (chart 07, top)</p>
+<figure class="chart"><img src="charts/07-icici-value-underwater-and-crashes.png" alt="ICICI Prudential Value Fund's 790-day spell below its September 2018 peak, plus bar charts of falls in four Nifty drops and NAV as a share of peak on key dates."></figure>
+<ul>
+<li>Peak: 7 Sep 2018. Back to that NAV: 5 Nov 2020. That is 790 days, and the NAV never touched its peak in between (the best it got was 99.99%).</li>
+<li>Phase 1, Sep 2018 to Feb 2020 (about 17 months): the fund slid to 86% of peak (Feb 2019), recovered only to 95% (Mar 2019), and was at 92% in Dec 2019 and 20 Feb 2020. Over the same time the Nifty proxy was at 106 and the median value-fund peer at 97 (both on the same 100 base). So the fund lagged both.</li>
+<li>Phase 2, 20 Feb to 23 Mar 2020: it fell from 92% to 63% of the old peak (−31%). The Nifty proxy fell 37% and the peer median 36% over the same weeks.</li>
+<li>Phase 3, Mar to Nov 2020: back to 100% on 5 Nov. At that date the Nifty proxy was at 106.6 and the peer median at 95.</li>
+<li>The fund&rsquo;s own manager gives the reason in a Dec 2025 interview: the strategy &ldquo;tends to work well during a broad-based market rally&rdquo; and does not do well &ldquo;during narrow rallies&rdquo;; he names 2017-18 (mid and small caps led) and 2007-08 (infrastructure led) as the two earlier cases (Value Research link below). That fits 2018-19 and is a stated reason, not something we verified stock by stock.</li>
+</ul>
+<p><strong>Falls in the four big Nifty drops</strong> (chart 07, bottom left; the dates are the Nifty proxy&rsquo;s peak and trough, so the numbers are like for like)</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Drop</th>
+<th>Nifty proxy</th>
+<th>Value peers (median)</th>
+<th>ICICI Pru Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>14 Jan to 23 Mar 2020</td>
+<td>−38.4%</td>
+<td>−37.3%</td>
+<td>−33.4%</td>
+</tr>
+<tr>
+<td>18 Oct 2021 to 17 Jun 2022</td>
+<td>−16.6%</td>
+<td>−16.2%</td>
+<td>−10.1%</td>
+</tr>
+<tr>
+<td>26 Sep 2024 to 4 Mar 2025</td>
+<td>−15.5%</td>
+<td>−17.6%</td>
+<td>−13.9%</td>
+</tr>
+<tr>
+<td>2 Jan to 31 Mar 2026</td>
+<td>−15.1%</td>
+<td>−14.3%</td>
+<td>−12.8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Its own worst peak-to-trough inside those windows was a little deeper: −33.9%, −12.4%, −14.0% and −12.8%. The fund got back to its own pre-2020 level on 6 Aug 2020, three months before the Nifty proxy did (9 Nov 2020). Peer counts are 9 to 15 funds depending on when each peer started, so the peer column is rough.</p>
+<p><strong>Consistency against value-fund peers</strong> (chart 08, top)</p>
+<figure class="chart"><img src="charts/08-icici-value-consistency-and-last-year.png" alt="Rolling 1-year and 3-year lead of ICICI Prudential Value Fund over value-fund peers, last-twelve-months path, and a 1-year return bar chart of 16 value funds to 1 December 2026."></figure>
+<ul>
+<li>Peers here are the 14 value funds in our 181-fund screen that have enough history, not an official category list. The fund itself is left out of its own median.</li>
+<li>1-year windows (3,174 daily windows since Jan 2014): ahead of the median 64% of the time, in the top quarter 42%, in the bottom quarter 15%.</li>
+<li>3-year windows (2,686 since Jan 2016): ahead 72%, top quarter 47%, bottom quarter 20%.</li>
+<li>Year by year, the 3-year share ahead was 0% in 2018 and 2019, then 77% in 2020 and 100% every year from 2021 to 2025, and 70% so far in 2026.</li>
+<li>Caution: neighbouring windows overlap, so these are not independent tests, and part of the 2014 to 2020 record belongs to earlier managers.</li>
+</ul>
+<p><strong>Why the last year is −1.1%</strong> (chart 08, bottom)</p>
+<ul>
+<li>Against the Nifty proxy (−0.3% over the same year) it did better in the Jan to Mar 2026 fall (−12.2% vs −14.6%), was about flat in Apr to Oct (−1.4% vs +0.3%), and then trailed in the Oct to Dec rebound (+14.2% vs +16.5%).</li>
+<li>Against value peers the spread is wide: the best three (DSP Value, Axis Value, HDFC Value) were +8% to +11%, and the worst (Sundaram, Nippon, Templeton) were −1.4% to −3.4%. The peer median is about +0.5% (Integrato&rsquo;s category median is about +2.0%, a different peer list). So &ldquo;value&rdquo; is a wide label and what the fund holds matters.</li>
+<li>What the managers themselves said, which we have not tested: in Dec 2025 Dharmesh Kakkad said the fund was overweight technology, FMCG, pharma and oil and gas. In Oct 2026 Naren said AI had &ldquo;disrupted the sector to some extent&rdquo; for IT and that insurance stocks had fallen sharply. The 31 Oct factsheet shows IT at 7.4% and insurance at 10.9% (LIC alone 5.6%). <strong>Idea:</strong> if Vipul wants a real answer, we would need the fund&rsquo;s monthly portfolio lists to do a sector-by-sector breakdown. We have not done that.</li>
+</ul>
+<p><strong>Portfolio style and concentration</strong> (fund house factsheet, 31 Oct 2026)</p>
+<ul>
+<li>Labelled &ldquo;Diversified&rdquo; by size (large, mid and small mixed), value style. 96.4% in equities, about 9.3% of that in positions under 1% each.</li>
+<li>Top 5 sectors add up to 74.8%: financial services 40.3%, FMCG 10.8%, healthcare 8.7%, oil and gas 7.6%, IT 7.4%.</li>
+<li>Top 5 stocks add up to 35.2%: ICICI Bank 9.40%, HDFC Bank 9.33%, ITC 5.91%, LIC 5.61%, Reliance 4.99%.</li>
+<li>Portfolio turnover 0.73 times a year (low). 3-year standard deviation 13.06%, Sharpe 0.44, beta 0.79 (the fund house&rsquo;s own figures).</li>
+<li>Plain reading: it is a bank-heavy, large-company-heavy value fund, not a mid or small cap fund. 40% in one sector is a real concentration, and the same two banks are about 19% of the money.</li>
+</ul>
+<p><strong>Costs</strong></p>
+<ul>
+<li>Direct plan base expense ratio: 0.80% a year (regular plan 1.20%). This is the &ldquo;base&rdquo; figure as of 31 Oct; the fund house points to a separate total-expense page for the full TER, which we did not open.</li>
+<li>Exit load: 1% if redeemed within 12 months of allotment, nil after 12 months.</li>
+<li>On ₹1,00,000 held a year, 0.80% is about ₹800 a year.</li>
+</ul>
+<p><strong>Does size hurt at ₹57,760 Cr?</strong></p>
+<ul>
+<li>Closing size on 31 Oct 2026 was ₹57,760 Cr (factsheet). Our AUM sources do not agree: the press release gave ₹61,102 Cr on 31 Jul and an aggregator gave ₹63,823 Cr on 1 Dec. The NAV fell 5.8% from 31 Jul to 30 Oct, which would take ₹61,102 Cr to about ₹57,550 Cr, so net buying and selling was roughly flat (about +₹200 Cr). The November rise of 11.7% takes ₹57,760 Cr to about ₹64,500 Cr, close to the aggregator figure. So the figures are roughly consistent; we have not reconciled them exactly.</li>
+<li>Evidence from the wider world: Chen, Hong, Huang and Kubik (American Economic Review, 2004) found that size hurts mostly small-company funds, because buying and selling moves prices there. This fund keeps most of its money in large banks and household names, so that channel looks weak. (This is an inference about this fund, not a measurement.)</li>
+<li>What size does take away: it cannot hold many small or mid companies at a meaningful weight. A ₹57,760 Cr fund needs about ₹580 Cr to take a 1% position.</li>
+<li>In our data: the 3-year consistency was 100% in each year 2021 to 2025, while the fund grew. That does not show size is harmless, but it has not shown up yet.</li>
+<li><strong>Idea:</strong> watch the 3-year rolling lead over the peer median (+6.4 points now, down from about +45 in 2023, chart 08 top) as a plain size and style indicator. It is not a rule.</li>
+</ul>
+<p><strong>The managers (Vipul asked for the human side)</strong></p>
+<ul>
+<li>Per the factsheet: Sankaran Naren (managing since Jan 2021; the AMC&rsquo;s CIO; 36 years in markets), Dharmesh Kakkad (since Jan 2021; 16 years), Masoomi Jhurmarvala (since Nov 2024; 10 years). They manage 8, 10 and 7 schemes each, most jointly.</li>
+<li>Naren has not written a book that we could find. He is featured in Anuj Shah&rsquo;s <em>Brightest Investment Minds</em> (a book written by Shah; we saw it only in a search listing). His own recommended reading list is public (links below).</li>
+<li>Themes in what they say, in their own words:</li>
+<li>Naren: &ldquo;can you be contrarian in the same things all the time? The answer is no&rdquo;; contrarian investing &ldquo;is very lonely&rdquo;; cheap is not enough, you check leverage, who already owns it, and disruption. He keeps away from social media, says luck matters over three months and not over twenty years, and has been steadily saying markets can be more volatile than investors expect and that people should use asset allocation (Mint, Oct 2026).</li>
+<li>Kakkad: &ldquo;relative value&rdquo;, margin of safety, patience, and rotating sectors as value moves. He sells when value is unlocked, when optimism is extreme, or when something better is available. He admits the fund lags in narrow rallies.</li>
+<li>Jhurmarvala: we found no long interview or podcast. Only short event write-ups on LinkedIn about specialised investment funds and quality investing (listed in a search, not opened). So we know the least about her.</li>
+<li>Plain reading: the stated process matches the numbers we saw (smaller falls, slow starts in narrow rallies). It is a &ldquo;buy what is unloved and wait&rdquo; process, so long quiet spells like 2018 to 2020 are part of it.</li>
+</ul>
+<p>Links (label shows what each is; &ldquo;opened&rdquo; means I read the page, &ldquo;listed&rdquo; means it came up in search and I did not open it):</p>
+<ul>
+<li>Kakkad interview, Value Research, 31 Dec 2025, &ldquo;We don&rsquo;t see a major market downturn right now&rdquo; (opened): https://www.valueresearchonline.com/stories/227358/we-dont-see-major-market-downturn-right-now-dharmesh-kakkad-icici-interview/</li>
+<li>Naren, Mint Money Guru, 2 Oct 2026 (opened): https://www.livemint.com/money/personal-finance/s-naren-icici-prudential-amc-indian-markets-asset-allocation-contrarian-fund-value-investing-small-caps-mid-caps-11790693503142.html</li>
+<li>Naren, Outlook Money event talk, 23 Sep 2026 (opened): https://www.outlookmoney.com/invest/contrarian-investing-is-not-just-about-buying-cheap-stocks-sankaran-naren</li>
+<li>Naren, Morningstar India interview, 3 Aug 2023, on mindset and mistakes (opened): https://www.morningstar.in/posts/74761/sankaran-naren-on-staying-grounded,-avoiding-social-media,-and-the-thrill-of-the-job.aspx</li>
+<li>Naren, Zerodha Educate podcast, Aug 2022, with transcript (opened): https://tradingqna.com/t/zerodha-educate-podcast-timeless-principals-of-investing-with-sankaran-naren/135516</li>
+<li>Naren, MF Chronicles with Vikaas Sachdeva, Ep. 6, Feb 2026, about hybrid funds and temperament (opened; transcript skimmed, not fully read): https://www.youtube.com/watch?v=a0GPTrE9QR0</li>
+<li>Naren&rsquo;s five favourite books, CNBC-TV18, 29 Oct 2020 (opened): https://www.cnbctv18.com/business/bookmark-5-books-that-influenced-icici-prudential-mutual-funds-s-naren-in-life-7336161.htm (Howard Marks, Montier, Gawande, Mihaljevic, Christensen)</li>
+<li>Kakkad on pharma and biosimilars, Value Research (listed): https://www.valueresearchonline.com/stories/227344/biosimilars-next-big-thing-pharma-icici-pru-dharmesh-kakkad-interview/</li>
+<li>Kakkad, Fund Manager Series video (listed): https://www.youtube.com/watch?v=vjblSYmaKxU</li>
+<li>Jhurmarvala, LinkedIn event note on long-short funds (listed): https://www.linkedin.com/posts/anup-bhaiya-108b7011_investing-wisdom-with-ms-masoomi-jhurmavala-activity-7474300898341490688-bv5C</li>
+</ul>
+<p><strong>Status on our list:</strong> ICICI Pru Value Fund is not on the watchlist. On the 2 Dec numbers it passes 4 of 4 marks on both the fixed 1.25 line and the live Nifty line (tail ratio 1.463, 0.18 above the live line), which is a wider cushion than most of the 14. Nothing here changes any verdict.</p>
+<hr />
+<h2>2. Mark 2 re-scored against the Nifty&rsquo;s live line (input for Proposal B and R3)</h2>
+<p>Mark 2 passes a fund when its tail ratio (average of its best 10% months divided by its worst 10% months) is above a line. Today the line is fixed at 1.25. For this test the line is the Nifty proxy&rsquo;s own live tail ratio from the 2 Dec run: <strong>1.280</strong>. Nothing else was changed. Chart 09.</p>
+<figure class="chart"><img src="charts/09-mark-2-live-line-comparison.png" alt="Nifty proxy tail-ratio line over recent weeks and three years, and a bar chart of 17 funds' tail ratios against the fixed 1.25 line and the live 1.280 line."></figure>
+<p><strong>In four sentences</strong></p>
+<ol>
+<li>On the 2 Dec numbers, 4 of the 17 funds lose one pass: BOI Small Cap (4 to 3), ICICI Pru Mid Cap (3 to 2), Invesco India Mid Cap (4 to 3) and Axis Midcap (4 to 3). The last two are not on our list.</li>
+<li>Only one change crosses the screen&rsquo;s pass line (3 of 4): ICICI Pru Mid Cap goes from 3 of 4 to 2 of 4, the same count as the current drop candidate SBI PSU. That is a comparison, not a verdict change. BOI Small Cap, Invesco Mid and Axis Midcap would stay at 3 of 4, so they would still pass.</li>
+<li>Two more funds pass only by a hair: BOI Mfg &amp; Infra (1.2825, 0.003 above the live line) and SBI Focused (1.2893, 0.010 above). A line of 1.30 would take both to 2 of 4.</li>
+<li>The live line is not steady. By NAV date it moved between 1.243 and 1.280 in the last three weeks, and jumped 0.020 on 30 Nov alone. By pipeline run it ranged 1.251 to 1.280. At the month-ends of the last three years it ranged 1.215 to 1.333, and it sat below the fixed 1.25 from March to October 2026.</li>
+</ol>
+<p><strong>2 Dec re-score (all 17)</strong></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Fund</th>
+<th>Tail ratio</th>
+<th>Passes (1.25 line)</th>
+<th>Passes (live 1.280)</th>
+<th>Margin to live line</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BOI Small Cap</td>
+<td>1.259</td>
+<td>4</td>
+<td><strong>3</strong></td>
+<td>−0.021</td>
+</tr>
+<tr>
+<td>ICICI Pru Mid Cap</td>
+<td>1.262</td>
+<td>3</td>
+<td><strong>2</strong></td>
+<td>−0.017</td>
+</tr>
+<tr>
+<td>Invesco India Mid Cap*</td>
+<td>1.255</td>
+<td>4</td>
+<td><strong>3</strong></td>
+<td>−0.025</td>
+</tr>
+<tr>
+<td>Axis Midcap*</td>
+<td>1.269</td>
+<td>4</td>
+<td><strong>3</strong></td>
+<td>−0.011</td>
+</tr>
+<tr>
+<td>BOI Mfg &amp; Infra</td>
+<td>1.2825</td>
+<td>3</td>
+<td>3</td>
+<td>+0.003</td>
+</tr>
+<tr>
+<td>SBI Focused</td>
+<td>1.289</td>
+<td>3</td>
+<td>3</td>
+<td>+0.010</td>
+</tr>
+<tr>
+<td>Quant Infra</td>
+<td>1.329</td>
+<td>3</td>
+<td>3</td>
+<td>+0.049</td>
+</tr>
+<tr>
+<td>The other 10 (ABSL PSU, Invesco Infra, Canara Robeco Infra, SBI Healthcare, Bandhan Small Cap, ICICI Focused, Quant L&amp;M, SBI PSU, DSP Value, ICICI Pru Value*)</td>
+<td>1.37 to 1.59</td>
+<td>same</td>
+<td>same</td>
+<td>+0.09 to +0.31</td>
+</tr>
+</tbody>
+</table></div>
+<p>* not on our list. Pass counts for the funds not named above do not move at any line from 1.25 to 1.30 except BOI Mfg and SBI Focused at 1.30.</p>
+<p><strong>How it would have looked on each run day</strong> (the pass count under that run&rsquo;s own live line, versus the fixed line)</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Run</th>
+<th>Live line</th>
+<th>Funds whose count changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>18 Nov</td>
+<td>1.252</td>
+<td>none</td>
+</tr>
+<tr>
+<td>19 Nov</td>
+<td>1.252</td>
+<td>none</td>
+</tr>
+<tr>
+<td>20 Nov</td>
+<td>1.257</td>
+<td>Axis Midcap*</td>
+</tr>
+<tr>
+<td>23 Nov</td>
+<td>1.267</td>
+<td>BOI Small Cap, ICICI Pru Mid Cap, Axis Midcap*</td>
+</tr>
+<tr>
+<td>24 Nov</td>
+<td>1.251</td>
+<td>none</td>
+</tr>
+<tr>
+<td>25 Nov</td>
+<td>1.251</td>
+<td>none</td>
+</tr>
+<tr>
+<td>26 Nov</td>
+<td>1.268</td>
+<td>BOI Small Cap, ICICI Pru Mid Cap, Axis Midcap*</td>
+</tr>
+<tr>
+<td>1 Dec</td>
+<td>1.280</td>
+<td>BOI Small Cap, ICICI Pru Mid Cap, SBI Focused (3 to 2), Invesco Mid<em>, Axis Midcap</em></td>
+</tr>
+<tr>
+<td>2 Dec</td>
+<td>1.280</td>
+<td>BOI Small Cap, ICICI Pru Mid Cap, Invesco Mid<em>, Axis Midcap</em></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>ICICI Pru Mid Cap would have dropped to 2 of 4 on 4 of the 9 runs (23 Nov, 26 Nov, 1 Dec, 2 Dec); BOI Small Cap&rsquo;s pass count would have fallen on the same 4 days.</li>
+<li>SBI Focused would have gone to 2 of 4 on 1 Dec only. Its tail ratio that day was 1.2698 and moved to 1.289 on 2 Dec, so a live line would have changed its count for that one day.</li>
+<li>The line is jumpy because only a handful of Nifty months sit in each 10% tail, and one month entering or leaving shifts it. That is what the 30 Nov jump was.</li>
+</ul>
+<p><strong>What this says for Proposal B and R3</strong> (<strong>Proposal</strong> only; nothing applied)</p>
+<ul>
+<li>A live line makes mark 2 relative to the market, which is the point of the proposal. The cost is that a fund can change count with no change in the fund, just because one Nifty month moved.</li>
+<li>The funds affected are the same ones that were already on the thin edge of the old line (margins of 0.005 to 0.019 above 1.25). A live line mostly moves the &ldquo;thin&rdquo; funds, which is consistent with chart 04 in the backlog review.</li>
+<li><strong>Option 1:</strong> keep 1.25 fixed (stable, but ignores the Nifty&rsquo;s own tail). <strong>Option 2:</strong> use the live Nifty line as proposed (relative, but moves by ±0.03 in weeks). <strong>Option 3:</strong> use the live line but show the &ldquo;on the line&rdquo; label (R2) and only change a count when the fund is more than about 0.01 clear of it. Option 3 is an idea, not tested here.</li>
+<li>Of everything on this page, ICICI Pru Mid Cap is the one that needs a decision on its own. It is on the list at rank 8 (Watch), and under a live line it would carry the same 2 of 4 as SBI PSU.</li>
+</ul>
+<hr />
+<h2>3. Martin and Omega, an unscored side experiment</h2>
+<p>Nothing here is used in any rank or verdict. The same 17 funds plus the Nifty proxy, over the five years from 30 Nov 2021 to 30 Nov 2026 (the same window for everyone, so funds that started later are not left out). Chart 10.</p>
+<figure class="chart"><img src="charts/10-martin-omega-vs-our-rank.png" alt="Slope chart comparing our 2 December ranks of listed funds with Martin and Omega ratios over five years to 30 November 2026, plus a table of the values."></figure>
+<p><strong>Definitions used</strong></p>
+<ul>
+<li>Return = the compound yearly growth over the five years, from Direct Growth NAVs.</li>
+<li>Ulcer Index = how deep and how long a fund sat below its previous high (our existing mark 4 measure, recomputed on this window; it matches the pipeline&rsquo;s 5-year Ulcer to within 0.003 for all 14 listed funds).</li>
+<li><strong>Martin ratio</strong> = return ÷ Ulcer Index. We also show a version that subtracts a risk-free rate of 6.5% a year first (my assumption; roughly a government-bond or fixed-deposit yield).</li>
+<li><strong>Omega ratio</strong> = total of monthly gains above a threshold ÷ total of monthly shortfalls below it, over the 60 months. Two thresholds: 0% (does it make money in a month) and 6.5% a year (does it beat a deposit).</li>
+</ul>
+<p><strong>In four sentences</strong></p>
+<ol>
+<li>The new measures do not agree with our current ranks of the 14 listed funds: rank correlation −0.04 (Martin), +0.16 (Omega at 0%) and +0.38 (Omega at 6.5%), where 1 would be identical and 0 means no pattern at all. Martin and Omega agree with each other (0.95), so the gap is between them and our method, not between the two.</li>
+<li>Only 1 of our top 5 (BOI Mfg &amp; Infra) is in their top 5. Their top 5 on Martin are SBI Healthcare (4.01), DSP Value (3.44), SBI PSU (3.29), BOI Mfg &amp; Infra (3.21) and ICICI Pru Focused (3.09).</li>
+<li>The big gaps: DSP Value is our 14 but their 2; SBI PSU is our 13 (drop candidate) but their 3; SBI Healthcare 6 to 1; ICICI Pru Focused 10 to 5. The other way: BOI Small Cap is our 2 but their 10; Invesco India Infra 3 to 11; ABSL PSU 1 to 6.</li>
+<li>They do agree on the bottom: Quant Infra, Quant Large &amp; Mid and SBI Focused sit low on both. All 17 beat the Nifty proxy on both measures (Nifty Martin 1.58, Omega at 0%: 1.74, at 6.5%: 1.25).</li>
+</ol>
+<p><strong>Why they may differ (partly tested, partly judgement)</strong></p>
+<ul>
+<li>Our ranks use the whole history, including the 2020 crash and how a fund held up in it. This test covers only five years and so leaves that crash out; the 2020 crash, the deepest of the drops in section 1, falls outside it.</li>
+<li>Martin and Omega reward steady, smooth gains. SBI PSU compounded about 24.9% a year in the window (the best of the 17), which drives its high score. DSP Value has the lowest Ulcer Index (4.3), because it is a mild-mannered fund, which is what Martin rewards.</li>
+<li>Our rank also includes confidence tiers and the unproven-stress rule, which do not exist in a five-year ratio.</li>
+<li>So none of this says our method is wrong or Martin is right. It says a smooth-ride, one-window measure ranks funds almost independently of ours.</li>
+</ul>
+<p><strong>Where the three extras sit among all 18:</strong> Invesco India Mid Cap* 4th on Martin (3.28), ICICI Pru Value* 5th (3.24) and 2nd on Omega at 0% (2.52), Axis Midcap* 12th (2.22). ICICI Pru Value is the one extra fund that looks good on our marks and on both of these.</p>
+<p>Full table (return = 5-year yearly growth; sorted by Martin):</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Fund</th>
+<th>Return</th>
+<th>Ulcer</th>
+<th>Martin</th>
+<th>Martin (less 6.5%)</th>
+<th>Omega 0%</th>
+<th>Omega 6.5%</th>
+<th>Our rank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SBI Healthcare Opps</td>
+<td>21.4%</td>
+<td>5.32</td>
+<td>4.01</td>
+<td>2.79</td>
+<td>2.59</td>
+<td>1.94</td>
+<td>6</td>
+</tr>
+<tr>
+<td>DSP Value</td>
+<td>14.8%</td>
+<td>4.30</td>
+<td>3.44</td>
+<td>1.93</td>
+<td>2.45</td>
+<td>1.67</td>
+<td>14</td>
+</tr>
+<tr>
+<td>SBI PSU</td>
+<td>24.9%</td>
+<td>7.58</td>
+<td>3.29</td>
+<td>2.43</td>
+<td>2.33</td>
+<td>1.87</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Invesco India Mid Cap*</td>
+<td>21.1%</td>
+<td>6.42</td>
+<td>3.28</td>
+<td>2.27</td>
+<td>2.26</td>
+<td>1.78</td>
+<td>–</td>
+</tr>
+<tr>
+<td>ICICI Pru Value*</td>
+<td>16.4%</td>
+<td>5.05</td>
+<td>3.24</td>
+<td>1.95</td>
+<td>2.52</td>
+<td>1.74</td>
+<td>–</td>
+</tr>
+<tr>
+<td>BOI Mfg &amp; Infra</td>
+<td>21.3%</td>
+<td>6.62</td>
+<td>3.21</td>
+<td>2.23</td>
+<td>2.51</td>
+<td>1.91</td>
+<td>4</td>
+</tr>
+<tr>
+<td>ICICI Pru Focused</td>
+<td>17.3%</td>
+<td>5.61</td>
+<td>3.09</td>
+<td>1.93</td>
+<td>2.30</td>
+<td>1.69</td>
+<td>10</td>
+</tr>
+<tr>
+<td>ABSL PSU Equity</td>
+<td>24.7%</td>
+<td>8.26</td>
+<td>2.99</td>
+<td>2.21</td>
+<td>2.37</td>
+<td>1.89</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Canara Robeco Infra</td>
+<td>19.1%</td>
+<td>6.64</td>
+<td>2.88</td>
+<td>1.90</td>
+<td>2.28</td>
+<td>1.72</td>
+<td>5</td>
+</tr>
+<tr>
+<td>ICICI Pru Mid Cap</td>
+<td>17.1%</td>
+<td>6.34</td>
+<td>2.70</td>
+<td>1.67</td>
+<td>2.08</td>
+<td>1.60</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Bandhan Small Cap</td>
+<td>20.6%</td>
+<td>7.88</td>
+<td>2.61</td>
+<td>1.79</td>
+<td>2.23</td>
+<td>1.73</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Axis Midcap*</td>
+<td>14.1%</td>
+<td>6.37</td>
+<td>2.22</td>
+<td>1.20</td>
+<td>1.96</td>
+<td>1.47</td>
+<td>–</td>
+</tr>
+<tr>
+<td>BOI Small Cap</td>
+<td>19.4%</td>
+<td>8.87</td>
+<td>2.19</td>
+<td>1.46</td>
+<td>2.14</td>
+<td>1.68</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Invesco India Infra</td>
+<td>17.5%</td>
+<td>8.12</td>
+<td>2.15</td>
+<td>1.35</td>
+<td>2.01</td>
+<td>1.58</td>
+<td>3</td>
+</tr>
+<tr>
+<td>SBI Focused</td>
+<td>11.4%</td>
+<td>6.56</td>
+<td>1.73</td>
+<td>0.74</td>
+<td>1.94</td>
+<td>1.35</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Quant Large &amp; Mid</td>
+<td>15.6%</td>
+<td>9.21</td>
+<td>1.69</td>
+<td>0.99</td>
+<td>1.96</td>
+<td>1.51</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Nifty 50 proxy</td>
+<td>10.0%</td>
+<td>6.36</td>
+<td>1.58</td>
+<td>0.56</td>
+<td>1.74</td>
+<td>1.25</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Quant Infra</td>
+<td>15.7%</td>
+<td>10.52</td>
+<td>1.50</td>
+<td>0.88</td>
+<td>1.84</td>
+<td>1.46</td>
+<td>12</td>
+</tr>
+</tbody>
+</table></div>
+<p>* not on our list.</p>
+<p><strong>Idea, not a proposal:</strong> carry Martin and Omega as two greyed-out &ldquo;shadow&rdquo; columns next to the ranks for a few months, and see whether they ever lead a call that the scored marks later confirm. They are cheap to compute, and the pipeline already has the NAVs and the 5-year Ulcer Index. That is the only role these should play unless Vipul decides otherwise.</p>
+<hr />
+<h2>Decisions Vipul might want to make (all optional; nothing waits on them)</h2>
+<ol>
+<li><strong>Proposal B / R3 (live Nifty line for mark 2):</strong> the evidence is in section 2. The question is Option 1, 2 or 3 above. If he picks 2 or 3, ICICI Pru Mid Cap is the one fund whose count would cross the pass line today.</li>
+<li><strong>ICICI Pru Value Fund:</strong> add to the watchlist, keep as a &ldquo;looked at&rdquo; note, or leave it. It passes all four marks on both lines. The open points are the 40% in one sector, the 2018 to 2020 spell under earlier managers, and the lag in narrow rallies.</li>
+<li><strong>Martin and Omega:</strong> shadow columns, or stop here.</li>
+<li><strong>Optional deeper question:</strong> a stock-level breakdown of ICICI Pru Value&rsquo;s last year (needs the monthly portfolio files from the fund house). Not started.</li>
+</ol>
+<h2>What was not done or not checked</h2>
+<ul>
+<li>The ₹57,760 Cr, ₹61,102 Cr and ₹63,823 Cr sizes are not reconciled to the rupee.</li>
+<li>The 0.80% is the base expense ratio on the factsheet; the full TER page was not opened.</li>
+<li>The manager links marked &ldquo;listed&rdquo; were not opened. No stock-level attribution was run. The Invesco India Mid Cap factsheet PDF still returns a 403 error, so that fund&rsquo;s portfolio facts remain unconfirmed from the factsheet.</li>
+<li>The 17-fund tail-ratio test uses the pipeline&rsquo;s own method (completed and partial months as in the 2 Dec run); Proposal R1 (completed months only) would shift some of these numbers.</li>
+</ul>
+      <p class="page-footer">Research only. Past returns are not a forecast. <a href="../../index.html">Back to MF Learnings</a>.</p>
+    </div>
+  </body>
+</html>

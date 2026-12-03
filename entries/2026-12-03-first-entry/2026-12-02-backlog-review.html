@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Learnings log: backlog review, 17 Nov to 2 Dec 2026 — MF Learnings</title>
+    <style>
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+        font-size: 14px;
+        line-height: 1.5;
+        color: #24292e;
+        background-color: #fff;
+      }
+      a {
+        color: #0366d6;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .container-lg {
+        max-width: 1012px;
+        margin-right: auto;
+        margin-left: auto;
+        padding-right: 16px;
+        padding-left: 16px;
+        margin-top: 32px;
+        margin-bottom: 32px;
+      }
+      .markdown-body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+        font-size: 16px;
+        line-height: 1.5;
+        word-wrap: break-word;
+        color: #24292e;
+      }
+      .markdown-body > *:first-child { margin-top: 0 !important; }
+      .markdown-body > *:last-child { margin-bottom: 0 !important; }
+      .markdown-body h1,
+      .markdown-body h2,
+      .markdown-body h3,
+      .markdown-body h4 {
+        margin-top: 24px;
+        margin-bottom: 16px;
+        font-weight: 600;
+        line-height: 1.25;
+      }
+      .markdown-body h1 {
+        padding-bottom: 0.3em;
+        font-size: 2em;
+        border-bottom: 1px solid #eaecef;
+      }
+      .markdown-body h2 {
+        padding-bottom: 0.3em;
+        font-size: 1.5em;
+        border-bottom: 1px solid #eaecef;
+      }
+      .markdown-body h3 { font-size: 1.25em; }
+      .markdown-body h4 { font-size: 1em; }
+      .markdown-body p {
+        margin-top: 0;
+        margin-bottom: 16px;
+      }
+      .markdown-body ul,
+      .markdown-body ol {
+        margin-top: 0;
+        margin-bottom: 16px;
+        padding-left: 2em;
+      }
+      .markdown-body li { margin-top: 0.25em; }
+      .markdown-body li + li { margin-top: 0.25em; }
+      .markdown-body hr {
+        height: 0.25em;
+        padding: 0;
+        margin: 24px 0;
+        background-color: #eaecef;
+        border: 0;
+      }
+      .markdown-body code {
+        padding: 0.2em 0.4em;
+        margin: 0;
+        font-size: 85%;
+        background-color: rgba(27,31,35,0.05);
+        border-radius: 3px;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      }
+      .markdown-body strong { font-weight: 600; }
+      .markdown-body blockquote {
+        margin: 0 0 16px;
+        padding: 0 1em;
+        color: #6a737d;
+        border-left: 0.25em solid #dfe2e5;
+      }
+      .page-nav {
+        margin: 0 0 16px;
+        font-size: 14px;
+      }
+      .page-footer {
+        margin-top: 32px;
+        padding-top: 16px;
+        border-top: 1px solid #eaecef;
+        color: #6a737d;
+        font-size: 14px;
+      }
+      .chart {
+        margin: 0 0 16px;
+      }
+      .chart img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        border: 1px solid #eaecef;
+        border-radius: 4px;
+        background: #fff;
+      }
+      .tbl {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        max-width: 100%;
+        margin: 0 0 16px;
+      }
+      .markdown-body table {
+        border-collapse: separate;
+        border-spacing: 0;
+        width: 100%;
+        font-size: 0.875em;
+      }
+      .markdown-body th,
+      .markdown-body td {
+        padding: 6px 13px;
+        border: 1px solid #dfe2e5;
+        text-align: left;
+        vertical-align: top;
+      }
+      .markdown-body th {
+        font-weight: 600;
+        background: #f6f8fa;
+      }
+      .tbl th:first-child,
+      .tbl td:first-child {
+        position: sticky;
+        left: 0;
+        z-index: 2;
+        background: #fff;
+        text-align: left;
+        white-space: normal;
+        border-right: 1px solid #d0d7de;
+        box-shadow: 2px 0 4px -2px rgba(29,35,48,0.12);
+      }
+      .tbl thead th:first-child {
+        z-index: 3;
+        background: #f6f8fa;
+      }
+      .tbl table.has-rank th:first-child,
+      .tbl table.has-rank td:first-child {
+        width: 2.1rem;
+        min-width: 2.1rem;
+        max-width: 2.1rem;
+        padding: 6px 4px;
+        text-align: center;
+        left: 0;
+        border-right: none;
+        box-shadow: none;
+      }
+      .tbl table.has-rank th:nth-child(2),
+      .tbl table.has-rank td:nth-child(2) {
+        position: sticky;
+        left: 2.1rem;
+        z-index: 2;
+        background: #fff;
+        text-align: left;
+        white-space: normal;
+        border-right: 1px solid #d0d7de;
+        box-shadow: 2px 0 4px -2px rgba(29,35,48,0.12);
+      }
+      .tbl table.has-rank thead th:first-child,
+      .tbl table.has-rank thead th:nth-child(2) {
+        z-index: 3;
+        background: #f6f8fa;
+      }
+      @media (max-width: 720px) {
+        .tbl th:first-child,
+        .tbl td:first-child {
+          min-width: 7rem;
+          max-width: 9.5rem;
+        }
+        .tbl table.has-rank th:first-child,
+        .tbl table.has-rank td:first-child {
+          width: 2.1rem;
+          min-width: 2.1rem;
+          max-width: 2.1rem;
+        }
+        .tbl table.has-rank th:nth-child(2),
+        .tbl table.has-rank td:nth-child(2) {
+          min-width: 6.5rem;
+          max-width: 8.5rem;
+        }
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="container-lg markdown-body">
+      <p class="page-nav"><a href="../../index.html">MF Learnings</a> · Backlog review · <a href="2026-12-02-followup.html">Follow-up</a></p>
+      <h1>Learnings log: one-time backlog review, 17 Nov to 2 Dec 2026 (16 days)</h1>
+<p>Research only. Past returns are not a forecast. Nothing here changes the rulebook, the routines or any verdict. Any rule change below is a <strong>proposal for Vipul&rsquo;s yes or no</strong>.
+Written 2 Dec 2026, about 7:40 PM IST. One-time review, as Vipul approved. No recurring routine was created.</p>
+<h2>The seven things to remember</h2>
+<ol>
+<li><strong>Verdicts held, but partly because the method is frozen.</strong> Since 19 Nov, none of the 14 verdicts or pass counts has changed in 8 ledger runs. Before that there were 4 verdict changes in the first 3 days. A verdict that stays put is not the same as being right: the real test is the 1-year and 3-year forward check, and none is due yet.</li>
+<li><strong>The thin margins are the real story.</strong> BOI Mfg &amp; Infra and Canara Robeco Infra clear mark 1 by only 0.012 and 0.013. ICICI Pru Mid Cap clears it by 0.006. Failing mark 1 would put each at 2 of 4, the same count as SBI PSU, our one drop candidate. BOI Mfg &amp; Infra and Canara Infra ranged from 0.012 to 0.077 over the 16 days, so which funds are &ldquo;on the line&rdquo; changes with the day.</li>
+<li><strong>Mark 2 (tail ratio) is the wobbliest mark.</strong> 15 of 181 screened funds flipped mark 2 in 16 days, against 3, 2 and 0 for marks 3, 1 and 4. 77 of 181 funds sit between 1.20 and 1.30, right where the 1.25 line is.</li>
+<li><strong>Calendar edges move numbers without news.</strong> The first trading day of a month adds a one-day &ldquo;month&rdquo; (ICICI Pru Mid Cap 44.8% to 45.3%). A month finishing can lift a ratio (Invesco India Mid Cap 1.239 to 1.255 on 1 Dec). The 5-year start date rolling forward moved 5-year growth by up to 2 points in one day.</li>
+<li><strong>Lagging NAVs are normal, not an accident.</strong> SBI Focused or DSP Value was a trading day behind at 7 of the 9 recorded runs. The 7 to 11 AM rechecks sometimes catch up (SBI Focused&rsquo;s 1 Dec NAV appeared at 9:06 AM on 2 Dec) and sometimes don&rsquo;t (DSP Value stayed at 23 Nov all morning on 25 Nov). Each report already labels the NAV date.</li>
+<li><strong>Primary documents beat aggregators.</strong> Most of the figures we corrected came from a mixed or stale secondary source, or from our own wording: the Invesco Infra exit load, the Quant Large &amp; Mid manager date, an SBI Focused rounding, and conflicting BOI Small Cap manager and return claims.</li>
+<li><strong>Vipul&rsquo;s decision backlog is itself a risk.</strong> Question A has been open since 19 Nov and the method has been frozen since 19 Nov, 8:30 PM IST. Four more decisions are waiting. The 8 Dec drop day is 6 days away.</li>
+</ol>
+<h2>1. Method learnings</h2>
+<h3>1a. Which marks and margins wobble</h3>
+<figure class="chart"><img src="charts/02-thin-margins-wobble.png" alt="Three line charts of thin mark margins from mid-November to 2 December 2026: mark 1 skew, ICICI Prudential Mid Cap consistency score, and mark 2 tail ratio versus the Nifty live line."></figure>
+<figure class="chart"><img src="charts/04-mark-2-sits-on-the-crowd.png" alt="Histogram of tail ratios for 181 screened funds on 2 December 2026, clustered around the 1.25 line, and a bar chart of how often each mark flipped."></figure>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What we saw</th>
+<th>Why it moves</th>
+<th>Plain reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ICICI Pru Mid Cap, consistency score</td>
+<td>44.8% every run to 1 Dec, then 45.3% on 2 Dec. Tier Low to Medium, rank 10 to 8</td>
+<td>1 Dec added a one-day &ldquo;December&rdquo; point, so one 3-year and one 5-year window were added and both beat the median</td>
+<td>A real tier move from one day of data. It may reverse at month-end</td>
+</tr>
+<tr>
+<td>BOI Mfg &amp; Infra and Canara Infra, mark-1 skew margin</td>
+<td>0.075 on 18 Nov, 0.013 on 23 Nov, 0.055 on 25 Nov, 0.012 and 0.013 on 2 Dec</td>
+<td>The category (thematic) median jumped from −0.32 to −0.26 on 23 Nov: with 36 funds the median sits between two middle funds with a wide gap. It moved again on 25 Nov</td>
+<td>The funds barely changed. The yardstick moved</td>
+</tr>
+<tr>
+<td>ICICI Pru Mid Cap, mark-1 margin</td>
+<td>0.006 to 0.015 all 16 days</td>
+<td>Mid-cap median is only 0.006 away</td>
+<td>The thinnest on the list. A 0.006 gap is smaller than rounding on the printed table (−0.85 vs −0.85)</td>
+</tr>
+<tr>
+<td>Mark 2 line</td>
+<td>Fixed at 1.25. The Nifty proxy&rsquo;s own ratio went 1.252 on 18 Nov to 1.280 on 1 Dec</td>
+<td>November (+13.4%) entered the Nifty&rsquo;s best-10% months</td>
+<td>With a live line, 4 of the 27 funds that pass 4 of 4 would drop to 3 of 4: BOI Small Cap, Invesco India Mid Cap, Axis Midcap and ICICI Pru Flexi Cap</td>
+</tr>
+<tr>
+<td>BOI Small Cap, pillar C checks</td>
+<td>4/4, then 3/4 on 26 Nov (0.999 vs 1.00 line), then 4/4 on 1 Dec</td>
+<td>One rally month moved capture a hair</td>
+<td>The rating stayed Strong throughout. Checks flicker, ratings don&rsquo;t</td>
+</tr>
+<tr>
+<td>Universe, funds at 4 of 4</td>
+<td>23 on 18 Nov, 26 on 23 Nov, 23 on 25 Nov, 27 on 1 Dec</td>
+<td>Mostly mark 2 flickers and November finishing</td>
+<td>A &ldquo;pass list&rdquo; size is not a stable number</td>
+</tr>
+<tr>
+<td>5-year growth</td>
+<td>SBI PSU +22.9% to +24.9% on 1 Dec, then +24.5% on 2 Dec. Nifty proxy +10.0% to +9.6%</td>
+<td>The 5-year start date rolled from 25 Nov to 30 Nov 2021, when NAVs were 2 to 5% lower</td>
+<td>Do not read a daily 5-year change as news</td>
+</tr>
+<tr>
+<td>Mark 4 (Ulcer)</td>
+<td>0 of 181 funds flipped</td>
+<td>Needs a long drawdown history to change</td>
+<td>The steadiest mark</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Partial-month effect:</strong> the frozen method counts the month so far as a month. On the first trading day it is a one-day point. Recorded in the glossary on 2 Dec.
+<strong>Window-roll effect:</strong> the 5-year and rolling windows shift one day each day, so cut-off dates add noise.</p>
+<h3>1b. Data lags, source blocks and missed days</h3>
+<figure class="chart"><img src="charts/03-data-lags-and-gaps.png" alt="Calendar of report days from 17 November to 2 December 2026, and a bar chart of how many trading days SBI Focused and DSP Value NAVs lagged at each run."></figure>
+<ul>
+<li><strong>NAV lags:</strong> SBI Focused and DSP Value were one trading day behind the other 12 funds at 7 of the 9 recorded runs (never more than 1). Tables are labelled with each fund&rsquo;s own NAV date, and the 7 AM or later recheck brings the catch-up.</li>
+<li><strong>Market holiday:</strong> 24 Nov (Guru Nanak Jayanti). The 25 Nov run found no equity NAV for 24 Nov and used 23 Nov.</li>
+<li><strong>Missed days:</strong> 27 and 30 Nov (weekdays) had no run, so there are no ledger rows for them. 21 and 22 Nov were a weekend, no NAVs were missed. NAV history is rebuilt from the data each run, so the 1 Dec run reproduced all earlier figures. What was lost is the <em>day-by-day margin reading</em> on 27 and 30 Nov: we can&rsquo;t say whether any thin mark flipped in between. Day 1 (17 Nov) also started late: the 9 AM run did the work.</li>
+<li><strong>Blocked sources:</strong> the Invesco factsheet and the Bandhan and Canara Robeco listing pages refuse the research download tool (a 403 error), though they open in a browser. I hit the same Invesco 403 today. So Invesco Infra&rsquo;s manager start date still isn&rsquo;t re-read from Invesco&rsquo;s own factsheet.</li>
+<li><strong>Source conflicts settled by going to the fund house:</strong> SBI Healthcare manager (an aggregator was out of date; SBI factsheet gave Tanmaya Desai), BOI Small Cap expense ratio (0.42% base vs 0.82% total), BOI Small Cap manager start dates (AMFI sheet vs BOI&rsquo;s own notice). Still open: Bandhan AUM cites two sources, the BOI AUM date is 30 Oct in one place and 31 Oct in another, and Bandhan&rsquo;s page names two co-managers the AMFI list doesn&rsquo;t.</li>
+</ul>
+<h3>1c. Errors we made and corrected</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>What was wrong</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17 to 18 Nov</td>
+<td>Day 1 used 13 Nov NAVs for SBI Focused and DSP Value</td>
+<td>Moved to 16 Nov NAVs. SBI Focused 1-year went from 12.4% to 10.7%</td>
+</tr>
+<tr>
+<td>18 Nov</td>
+<td>Day 1 scored on a 5-year window. Full-history v1.1 later gave different falls (SBI PSU worst fall −24.1% to −47.1%)</td>
+<td>Not an error, but the two sets aren&rsquo;t comparable. Logged</td>
+</tr>
+<tr>
+<td>19 Nov</td>
+<td>&ldquo;Growth-to-fall ratio&rdquo; wording didn&rsquo;t match the brief</td>
+<td>Reworded. No delivered figure changed</td>
+</tr>
+<tr>
+<td>19 Nov, 8:45 PM</td>
+<td>Quant Large &amp; Mid history start was 2020 (an earlier manager). The rule says the lead manager&rsquo;s start</td>
+<td>Corrected to Feb 2025. Tier unchanged. Proposal A count 10 to 11 of 14</td>
+</tr>
+<tr>
+<td>23 Nov</td>
+<td>SBI Focused Top-2 share 71%. It was rounded twice (70.498 to 70.5 to 71)</td>
+<td>Corrected to 70%</td>
+</tr>
+<tr>
+<td>25 Nov, 11:58 AM</td>
+<td>Invesco India Infra exit load misstated</td>
+<td>Now: 1% within 1 year, only on units above the first 10%. No figure, verdict or mark changed</td>
+</tr>
+<tr>
+<td>26 Nov</td>
+<td>Another agent&rsquo;s BOI Small Cap claims: wrong first manager, a first-era return of 38.9% (we got 30.3%), mixed peer sets for rank</td>
+<td>Corrected from BOI&rsquo;s own factsheets. Our Day 1 report already named Khandelwal</td>
+</tr>
+<tr>
+<td>1 and 2 Dec</td>
+<td>SBI Healthcare expense ratio &ldquo;0.98%&rdquo; in the card vs &ldquo;1.00%&rdquo; in our change record</td>
+<td>Both end at 0.95%. Flagged, not yet reconciled</td>
+</tr>
+<tr>
+<td>17 Nov</td>
+<td>The Quant SEBI front-running probe was &ldquo;remembered, not sourced&rdquo;</td>
+<td>Later checked against sebi.gov.in. No final order. Hold stays</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Lessons:</strong> (i) keep one source per fact in the change log; (ii) never put a &ldquo;from memory&rdquo; claim in a verdict; (iii) a fix is not done until the report, the card and the change log all carry it.</p>
+<h3>1d. Proposals from this section (for Vipul&rsquo;s approval only, nothing applied)</h3>
+<ul>
+<li><strong>R1. Completed months only.</strong> Compute rolling windows and category medians on finished months, and show the month-so-far as a side note. Would stop the one-day flips. A method change, so a v1.x number and a &ldquo;provisional&rdquo; tag.</li>
+<li><strong>R2. &ldquo;On the line&rdquo; label.</strong> Next to any mark with a margin under a set size (say 0.02 on skew, 0.01 on tail ratio), print &ldquo;on the line&rdquo; plus the range seen so far. Display only.</li>
+<li><strong>R3. Live Nifty line for mark 2.</strong> Already open as Proposal B. This review adds evidence: 15 of 181 funds flip on it, and 4 of the 27 would lose a pass.</li>
+<li><strong>R4. Before 8 Dec</strong>, show each fund&rsquo;s margin and its 16-day range beside the drop call, so a rounding-size gap isn&rsquo;t the deciding fact.</li>
+</ul>
+<h2>2. Calls that held vs flipped</h2>
+<figure class="chart"><img src="charts/01-calls-held-vs-flipped.png" alt="Grid of fund verdicts from 17 November to 2 December 2026, showing four verdict changes in the first three days and none after 19 November."></figure>
+<ul>
+<li><strong>Held, 19 Nov to 2 Dec (8 ledger runs):</strong> all 14 verdicts, all 14 pass counts, all ranks except three on 2 Dec (ICICI Pru Mid Cap 10 to 8, SBI Focused 8 to 9, ICICI Pru Focused 9 to 10).</li>
+<li><strong>Flipped, 17 to 19 Nov (4 changes):</strong> SBI PSU Watch to Drop candidate (2 of 4 on the full-history marks); BOI Mfg &amp; Infra Watch to Keep; DSP Value Watch to Keep on 18 Nov, then back to Watch on 19 Nov when rulebook v1.0 made its tail protection &ldquo;unverified&rdquo; (no real fall yet under the new manager). DSP Value flipped twice in two days, and both were method changes, not new data.</li>
+<li><strong>Day 1 ranking vs now:</strong> Day 1&rsquo;s tail score ranked SBI PSU #1 and Quant Infra #2 of 181. A day later SBI PSU was the drop candidate and Quant Infra was on governance hold. Lesson: a tail score alone picks funds that fall hard. The survival and unstressed rules (v1.1 and rulebook v1.0) did their job.</li>
+<li><strong>Tier changes (3):</strong> ABSL PSU and Invesco Infra Medium to Low on 20 Nov (driver-map red flags, single theme); ICICI Pru Mid Cap Low to Medium on 2 Dec (the one-day December point). The first two came from sourced evidence. The third is fragile.</li>
+<li><strong>Report length grew:</strong> about 11 KB on 17 Nov, 27 on 18 Nov, 34 on 19 Nov, 41 on 20 Nov, 59 and 57 KB on 1 and 2 Dec. See section 5.</li>
+</ul>
+<h2>3. Ideas from the wider financial world (ideas, not rules)</h2>
+<p>Every row is an <strong>idea</strong> for Vipul to consider, not a rule and not a change. Sources are cited by publication.</p>
+<div class="tbl"><table class="has-rank">
+<thead>
+<tr>
+<th>#</th>
+<th>Idea</th>
+<th>What the source says</th>
+<th>How it might help us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Martin ratio (Ulcer Performance Index)</strong> as a shadow column</td>
+<td>Peter Martin and Byron McCann introduced the Ulcer Index in <em>The Investor&rsquo;s Guide to Fidelity Funds</em> (1989). The Martin ratio is excess return divided by the Ulcer Index. <a href="https://www.tangotools.com/ui/ui.htm">Tango Tools: Ulcer Index and UPI</a></td>
+<td>We already use Ulcer for mark 4. This adds &ldquo;return per unit of pain&rdquo;</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Omega ratio</strong></td>
+<td>Keating and Shadwick (<em>Journal of Performance Measurement</em>, 2002): gains vs losses against a chosen threshold, using the whole distribution including fat tails. <a href="http://www.performance-measurement.org/KeatingShadwick2002a.pdf">Keating &amp; Shadwick, A Universal Performance Measure</a></td>
+<td>A fat-tail-aware check beside skew and tail ratio. The threshold you pick changes the answer, so show a few</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Capture ratios</strong></td>
+<td>Morningstar: use up- and down-capture together, compare in the same category, over periods with both rallies and falls. <a href="https://www.morningstar.com/investing-terms/upside-capture-ratio">Morningstar: Upside Capture Ratio</a></td>
+<td>Matches our mark 3. Show the capture ratio over rolling 3-year windows, not only the full period</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Fat tails and exposure (Taleb)</strong></td>
+<td>Taleb&rsquo;s <em>Statistical Consequences of Fat Tails</em> argues the payoff (exposure) matters more than predicting outcomes. <a href="https://arxiv.org/abs/2001.10488">Taleb, arXiv 2001.10488</a>. The barbell idea, a very safe part plus a small high-upside part and little in the middle, is from his book <em>Antifragile</em> (2012)</td>
+<td>The barbell is a portfolio question for Vipul and his human adviser, not a fund-by-fund rule. Our marks look at one fund at a time</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Few big winners drive results</strong></td>
+<td>Bessembinder (<em>Journal of Financial Economics</em>, 2018): about 4% of US stocks created all net stock-market wealth. <a href="https://www.sciencedirect.com/science/article/abs/pii/S0304405X18301521">Bessembinder, Do stocks outperform Treasury bills?</a></td>
+<td>Our fund growth also comes from a few huge years (SBI Healthcare 86% of 2021 to 25 growth from its best two years). Check whether a fund&rsquo;s right tail came from one or two stocks</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Survivorship bias</strong></td>
+<td>S&amp;P SPIVA India, mid-year 2026: only 74.3% of funds alive 10 years ago survive, so the quartile figures flatter active funds. <a href="https://www.spglobal.com/spdji/en/documents/spiva/spiva-india-scorecard-mid-year-2026.pdf">S&amp;P Dow Jones Indices: SPIVA India Scorecard, mid-year 2026</a></td>
+<td>Our 181-fund screen only holds funds with 5+ years that are alive today, so scores flatter. Keep a list of funds that merged or closed, and tag post-2020 launches</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Persistence is mostly momentum and cost</strong></td>
+<td>Carhart (<em>Journal of Finance</em>, 1997): after common factors and expenses, persistence is mostly explained away. The one persistent group is the worst funds. <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/j.1540-6261.1997.tb03808.x">Carhart, On Persistence in Mutual Fund Performance</a></td>
+<td>Good for &ldquo;avoid&rdquo;, weaker for &ldquo;pick&rdquo;. Treat 1-year strength with suspicion, and keep the 1-year and 3-year forward check as the test</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Luck vs skill</strong></td>
+<td>Fama and French (<em>Journal of Finance</em>, 2010): after costs few US funds cover their fees; before costs, the extreme tails show both skilled and unskilled managers. <a href="https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2010.01598.x">Fama &amp; French, Luck versus Skill</a></td>
+<td>27 of 181 pass 4 of 4. Expect some to be luck. Only the forward check can separate them</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Backtest overfitting</strong></td>
+<td>Bailey, Borwein, López de Prado and Zhu (<em>Notices of the AMS</em>, 2014): trying many rule settings on short history makes a good-looking result likely even with no real skill. <a href="https://www.ams.org/notices/201405/rnoti-p458.pdf">Bailey et al., Pseudo-Mathematics and Financial Charlatanism</a></td>
+<td>We have already tried v1.0, v1.1 and Proposals A to D on about 5 years of data. Keep a count of rule variants tried and keep the freeze until forward data arrives</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Fund size erodes returns, most in small-cap funds</strong></td>
+<td>Chen, Hong, Huang and Kubik (<em>American Economic Review</em>, 2004). <a href="https://www.aeaweb.org/articles?id=10.1257/0002828043052277">Chen et al., Does Fund Size Erode Mutual Fund Performance?</a></td>
+<td>BOI Small Cap&rsquo;s size rose from ₹1,517 Cr (Sep 2024) to ₹3,685 Cr (Oct 2026), about ₹1,900 Cr of it new money. Bandhan Small Cap is ₹35,204 Cr. Add &ldquo;size growth in 2 years&rdquo; to pillar D</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>Costs predict success</strong></td>
+<td>Morningstar&rsquo;s US study: the cheapest fifth of equity funds had a 62% success rate against 20% for the dearest fifth. <a href="https://www.morningstar.com/funds/fund-fees-predict-future-success-or-failure">Morningstar: Fund Fees Predict Future Success or Failure</a></td>
+<td>All 14 are Direct plans. Show each fund&rsquo;s expense rank inside its category</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Manager tenure is context, not a score</strong></td>
+<td>Morningstar: tenure alone is not a reliable predictor, and managers who switch firms often add return in the first 3 years, fading by year 5. <a href="https://assets.contentstack.io/v3/assets/blt4eb669caa7dc65b2/bltdaffd908bdd8439f/fund-managers-switching-firms.pdf">Morningstar: Fund Managers Switching Firms, Should You Tag Along?</a>. Chevalier and Ellison (<em>Journal of Finance</em>, 1999) link manager traits to returns. <a href="https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00130">Chevalier &amp; Ellison, Are Some Mutual Fund Managers Better Than Others?</a></td>
+<td>Keep tenure as a flag (we do), and add the team and the succession plan. This fits Question A on what &ldquo;current manager&rdquo; means</td>
+</tr>
+</tbody>
+</table></div>
+<h2>4. New-fund scan (outside our 14)</h2>
+<p>The 2 Dec screen has 27 funds at 4 of 4, 14 of them with history before the 2020 crash (the rest launched later and only look good on a shorter record). Of the 14 not on our list and with full history, I looked at two properly. Direct Growth NAVs from AMFI via api.mfapi.in, to 1 Dec 2026. These are screen results under the frozen v1.1 method, not verdicts.</p>
+<h3>4a. Invesco India Mid Cap (120403)</h3>
+<p>Chart: <figure class="chart"><img src="charts/05-new-fund-invesco-india-mid-cap.png" alt="Growth of 100 and drawdown chart for Invesco India Mid Cap versus ICICI Prudential Mid Cap and the Nifty 50 proxy, 2013 to 2026."></figure>. Pattern: grows like our ICICI Pru Mid Cap but with shallower falls.</p>
+<ul>
+<li><strong>Marks:</strong> 4 of 4 for two runs (1 and 2 Dec), 3 of 4 before. Skew −0.69 vs mid-cap median −0.85. Tail ratio <strong>1.255</strong>, which is 0.005 over the fixed line and 0.025 <em>under</em> the Nifty proxy&rsquo;s live reading of 1.280. Ulcer 7.4 vs 8.7. Capture vs the Nifty 1.19 up and 0.77 down.</li>
+<li><strong>Falls:</strong> worst fall −34.1% (Nifty −38.4%, ICICI Pru Mid Cap −44.0%). Recovered in 260 days from the 2020 peak. Worst 12 months −19.2%. History from 2013, so it has been tested by a real fall.</li>
+<li><strong>Growth:</strong> 5-year +20.6% a year, 3-year +23.2%, 1-year +12.8%. Only one negative calendar year (2018, −3.6%). Best 12 months +100%.</li>
+<li><strong>Weak spots:</strong> (i) the tail ratio only passes on the fixed line; (ii) size is large for a mid cap, ₹15,831 Cr on 31 Oct 2026; (iii) lead manager Aditya Khemani since 9 Nov 2023, about 3 years, so confidence would be capped at Medium (under 5 years of matched history). Invesco added Deepak Gupta on 1 Oct 2026 for arbitrage and derivatives only. (ii) and (iii) come from a web summary of Invesco&rsquo;s Oct 2026 factsheet: the PDF itself returned 403 to me, so <strong>not yet confirmed from the factsheet</strong>.</li>
+<li><strong>Human side not yet done:</strong> no search yet for the manager&rsquo;s public talks, writing or contact points.</li>
+</ul>
+<h3>4b. ICICI Pru Value Fund (120323)</h3>
+<p>Chart: <figure class="chart"><img src="charts/06-new-fund-icici-pru-value.png" alt="Growth of 100 and drawdown chart for ICICI Prudential Value Fund versus the Nifty 50 proxy, 2013 to 2026, showing a long underwater spell from 2018 to 2020."></figure>. Pattern: a comfortable pass, not a thin one, but a long wait to recover.</p>
+<ul>
+<li><strong>Marks:</strong> 4 of 4 and not close to the lines. Skew −0.16 vs value-fund median −0.60. Tail ratio <strong>1.463</strong>, well over both the fixed and live lines. Ulcer 6.6 vs 8.0. Capture vs the Nifty 0.99 up and 0.66 down.</li>
+<li><strong>Falls:</strong> worst fall −36.7% (Nifty −38.4%). It stayed under water for 790 days (Sep 2018 to Nov 2020). Worst 12 months −27.3%, 2 points worse than the Nifty&rsquo;s −25.4%.</li>
+<li><strong>Growth:</strong> 5-year +16.2% a year, 3-year +12.9%, but 1-year −1.1% and 2026 so far −1.4%. Best 12 months +98%.</li>
+<li><strong>Context (ICICI Pru factsheet, Oct 2026, read directly):</strong> managers Sankaran Naren and Dharmesh Kakkad since Jan 2021 and Masoomi Jhurmarvala since Nov 2024; closing size <strong>₹57,760 Cr</strong> on 31 Oct 2026; Direct base expense ratio 0.80%. A very large fund, which matters under idea 10. Lead tenure is about 5.9 years, enough to clear the 5-year cap.</li>
+<li><strong>Weak spots:</strong> very large; weak last year; a long recovery in 2018 to 2020.</li>
+</ul>
+<h3>4c. Also checked, no chart</h3>
+<ul>
+<li><strong>Axis Midcap (120505):</strong> 4 of 4 with tail ratio 1.269, so it would fail a live Nifty line. 5-year +13.9%. Falls shallowest of the three mid-cap funds (−29.4%). Not pursued.</li>
+<li><strong>Not looked at:</strong> Quant Mid Cap and Quant Focused (4 of 4, but the same Quant governance flag as our two Quant funds); Nippon US Equity Opportunities (a US-equity fund, so a rupee and US-market story, not the mandate); and the post-2020 launches (Business Cycle, Special Opportunities, Flexi Cap and others), which are all capped at Low until they meet a real fall.</li>
+</ul>
+<h2>5. Working-with-Vipul learnings</h2>
+<ul>
+<li><strong>Simple, instantly digestible.</strong> He lands on the one-line verdict and the short list of funds first. Reports grew from 11 KB to 57 KB in 16 days, and every new section so far (managers, factsheet links) was his ask. <em>Idea:</em> a 10-line front page above the full report. This needs his yes because it is a format change.</li>
+<li><strong>He asks doubts about what he sees.</strong> &ldquo;Is it fake data?&rdquo; about manager names, &ldquo;do you learn from the reports?&rdquo; about the public repo. Answer plainly, show the source, and say what is sourced and what isn&rsquo;t. Put a source link beside every new kind of data.</li>
+<li><strong>Judgement calls come with options, and nothing moves without his words.</strong> The current list: Question A, Proposal D, Invesco India Mid Cap, Proposal B, and the skin-in-the-game proposal. <em>Idea:</em> one single-page &ldquo;decisions waiting&rdquo; sheet with a pick-one per line.</li>
+<li><strong>Zero communication gaps.</strong> When a method, format or glossary change happens, tell the affected teammates at once. This has held on every change in the change log. Keep doing it.</li>
+<li><strong>The human side of fund managers matters to him.</strong> He asked for &ldquo;who runs it&rdquo;, factsheet links, and where managers write or speak. That belongs in every new-fund look, not only in the scrapbook. The scrapbook stays private.</li>
+<li><strong>He wants me to grow, not stand still.</strong> He asked for a &ldquo;learnings&rdquo; habit and for outside-world ideas. This log is the first. The only recurring part would be a Sunday review, and he chose a one-time review for now.</li>
+<li><strong>He decides faster on a short menu than on a long report.</strong> The menu below is built that way.</li>
+</ul>
+<h2>6. Question menu for Vipul (pick any)</h2>
+<ol>
+<li><strong>Look deeper at Invesco India Mid Cap:</strong> confirm the size and manager from the factsheet, and do the manager&rsquo;s human-side search.</li>
+<li><strong>Invesco India Mid Cap, add now, wait a week, or leave out?</strong> (The existing option. This review adds: it only passes on the fixed 1.25 line.)</li>
+<li><strong>Look deeper at ICICI Pru Value Fund:</strong> manager team and fund size.</li>
+<li><strong>Settle Question A</strong> (what &ldquo;current manager&rdquo; means). It lets the method unfreeze and a clean rerun happen.</li>
+<li><strong>Proposal R1:</strong> compute on finished months only, so one December day can&rsquo;t flip a tier.</li>
+<li><strong>Proposals R2 and R4:</strong> print an &ldquo;on the line&rdquo; label, and each fund&rsquo;s 16-day margin range, beside the 8 Dec drop calls.</li>
+<li><strong>Proposal R3:</strong> switch mark 2 to a live Nifty line (4 of 27 would lose a pass, including BOI Small Cap&rsquo;s 4 of 4).</li>
+<li><strong>Add shadow-only columns</strong> (Martin ratio, Omega) in a sandbox. Nothing scored, nothing published.</li>
+</ol>
+<h2>Method notes and sources used</h2>
+<ul>
+<li>Read from the store: daily/2026-11-17 to 2026-12-02 reports (not the sizing files), changes.md, watchlist.md, rulebook.md, glossary.md, data/ledger.csv, data/*-metrics.json (9 runs), research/ notes. No scrapbook, no sizing, no private files were read.</li>
+<li>Charts: matplotlib, built from the metrics files and AMFI NAVs (api.mfapi.in). Chart 3&rsquo;s lag rows use trading days (24 Nov was a holiday).</li>
+<li>ICICI Pru Value Fund and Invesco India Mid Cap figures are my own recomputation on the same monthly method, cross-checked against the 2 Dec screen values (skew, tail ratio, Ulcer, falls match).</li>
+<li>Limits: 16 days is far too short to judge a method. Everything above is about process and stability, not about which fund will do well.</li>
+</ul>
+      <p class="page-footer">Research only. Past returns are not a forecast. <a href="../../index.html">Back to MF Learnings</a>.</p>
+    </div>
+  </body>
+</html>
